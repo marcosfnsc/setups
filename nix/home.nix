@@ -1,9 +1,9 @@
-{ pkgs, unstablePkgs, pkgs_neofetch, ... }:
+{ pkgs, unstablePkgs, pkgs_neofetch, pkgs_yay, ... }:
 
 {
   home.username = "marcos";
   home.homeDirectory = "/home/marcos";
-  home.stateVersion = "26.05";
+  home.stateVersion = "26.11";
   home.enableNixpkgsReleaseCheck = false;
 
   home.packages = [
@@ -24,9 +24,9 @@
     pkgs.shellcheck
     pkgs.tinyxxd
     pkgs.tree
-    pkgs.yay
     pkgs.zsh
     pkgs_neofetch.neofetch
+    pkgs_yay.yay
     unstablePkgs.git
     unstablePkgs.kdePackages.kate
     unstablePkgs.kdePackages.okular
