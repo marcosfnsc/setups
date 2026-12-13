@@ -17,3 +17,4 @@
 	detachedHead = false
 [push]
 	autoSetupRemote = true
+	default = current
